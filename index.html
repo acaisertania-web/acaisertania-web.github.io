@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gera Lanches e Açaiteria | Sertânia – PE</title>
+  <meta name="description" content="Gera Lanches e Açaiteria em Sertânia, Pernambuco. Veja o cardápio e faça seu pedido pelo WhatsApp.">
+  <meta name="theme-color" content="#5b2a86">
+  <meta property="og:title" content="Gera Lanches e Açaiteria">
+  <meta property="og:description" content="Seu momento mais gostoso começa aqui!">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+  <!-- SEO: dados estruturados (apenas informações confirmadas) -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Restaurant","name":"Gera Lanches e Açaiteria","telephone":"+55 87 99193-5030",
+   "address":{"@type":"PostalAddress","streetAddress":"Rua Dr. Raul Lafayette, 131","addressLocality":"Sertânia","addressRegion":"PE","addressCountry":"BR"}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#cardapio">Ir para o cardápio</a>
+  <div class="demo-bar" role="note">Versão de demonstração: produtos, preços e imagens são apenas exemplos, não oficiais.</div>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="logo" aria-label="Gera Lanches e Açaiteria">
+        <span class="logo-icon" aria-hidden="true">🍇</span>
+        <span>Gera <small>Lanches e Açaiteria</small></span>
+      </a>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+      <nav id="nav" class="nav" aria-label="Principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+        <button class="btn btn-small" id="openCart">🛒 Pedido <b id="cartCount">0</b></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- BANNER -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="tag">Sertânia – PE</span>
+          <h1>Seu momento mais gostoso <em>começa aqui!</em></h1>
+          <p>Açaí cremoso, hambúrgueres, salgados e muito mais. Monte seu pedido e envie direto pelo WhatsApp.</p>
+          <div class="hero-cta">
+            <a href="#cardapio" class="btn">Faça seu pedido</a>
+            <a href="#contato" class="btn-ghost">Como chegar →</a>
+          </div>
+          <ul class="perks">
+            <li>✔ Pedido direto pelo WhatsApp</li>
+            <li>✔ Cardápio online</li>
+            <li>✔ Em Sertânia – PE</li>
+          </ul>
+        </div>
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="blob"></div>
+          <span class="float f1">🍇</span><span class="float f2">🍔</span><span class="float f3">🥟</span><span class="float f4">🍨</span>
+          <div class="hero-photo" data-img="img/banner.jpg">🥣</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO PEDIR -->
+    <section class="steps-sec" aria-label="Como pedir">
+      <div class="container steps">
+        <div class="step reveal"><span class="num">1</span><div><b>Escolha</b><small>Navegue pelo cardápio</small></div></div>
+        <div class="step reveal"><span class="num">2</span><div><b>Monte o pedido</b><small>Adicione ao carrinho</small></div></div>
+        <div class="step reveal"><span class="num">3</span><div><b>Envie</b><small>Finalize pelo WhatsApp</small></div></div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section id="cardapio" class="section">
+      <div class="container">
+        <h2 class="title reveal">Cardápio</h2>
+        <p class="sub reveal">Itens e preços de exemplo para demonstração. O cardápio real será definido pelo proprietário.</p>
+        <div class="tabs" id="tabs" role="tablist" aria-label="Categorias"></div>
+        <div class="grid" id="grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section alt">
+      <div class="container about">
+        <div class="reveal">
+          <h2 class="title left">Sobre nós</h2>
+          <p>A <strong>Gera Lanches e Açaiteria</strong> fica em Sertânia, Pernambuco, e é um lugar para quem gosta de açaí, lanches e salgados.</p>
+          <p>Este site foi criado para mostrar os produtos de forma prática e facilitar o contato e os pedidos pelo WhatsApp.</p>
+          <p class="note">Texto provisório, a ser revisado e complementado pelo proprietário.</p>
+        </div>
+        <ul class="cards reveal">
+          <li><span>📱</span><b>Pedido fácil</b>Envie o resumo pelo WhatsApp</li>
+          <li><span>🍽️</span><b>Variedade</b>Açaí, lanches, salgados e mais</li>
+          <li><span>📍</span><b>Em Sertânia</b>Rua Dr. Raul Lafayette, 131</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <h2 class="title reveal">Galeria</h2>
+        <p class="sub reveal">Imagens ilustrativas. Substitua pelas fotos reais da loja.</p>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section alt">
+      <div class="container contact">
+        <div class="reveal">
+          <h2 class="title left">Contato</h2>
+          <p>📞 <a href="tel:+5587991935030">(87) 99193-5030</a></p>
+          <p>📍 Rua Dr. Raul Lafayette, 131<br>Sertânia – Pernambuco</p>
+          <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/5587991935030?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Gera%20Lanches.">Chamar no WhatsApp</a>
+        </div>
+        <iframe class="map reveal" title="Mapa da Gera Lanches e Açaiteria" loading="lazy"
+          src="https://www.google.com/maps?q=Rua+Dr.+Raul+Lafayette,+131,+Sert%C3%A2nia,+PE,+Brasil&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div><p class="foot-logo">🍇 Gera <small>Lanches e Açaiteria</small></p><p class="small">Seu momento mais gostoso começa aqui!</p></div>
+      <div><b>Navegue</b><a href="#cardapio">Cardápio</a><a href="#sobre">Sobre nós</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a></div>
+      <div><b>Contato</b><a href="tel:+5587991935030">(87) 99193-5030</a><span>Rua Dr. Raul Lafayette, 131</span><span>Sertânia – PE</span></div>
+    </div>
+    <div class="foot-bottom">© <span id="year"></span> Gera Lanches e Açaiteria · Site de demonstração: conteúdo ilustrativo, sujeito à aprovação do proprietário.</div>
+  </footer>
+
+  <a class="wa-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" href="https://wa.me/5587991935030?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Gera%20Lanches.">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 23.6c-2 0-3.900-.6-5.500-1.600l-.4-.2-3.800 1.200 1.200-3.700-.3-.4A10.600 10.600 0 1 1 16 26.600zm5.800-7.900c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7 0a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.800 3.800 0 0 0-1.200 2.800 6.600 6.600 0 0 0 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 2.200.9 3 .9 4 .8a3.400 3.400 0 0 0 2.300-1.600 2.800 2.800 0 0 0 .2-1.600c-.1-.1-.3-.2-.6-.4z"/></svg>
+  </a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- CARRINHO -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart" id="cart" aria-label="Seu pedido" aria-hidden="true">
+    <div class="cart-head"><h3>Seu pedido</h3><button id="closeCart" aria-label="Fechar">✕</button></div>
+    <ul id="cartItems" class="cart-items"></ul>
+    <div class="cart-foot">
+      <label for="obs">Observações (opcional)</label>
+      <textarea id="obs" rows="2" placeholder="Ex.: sem cebola, troco para R$ 50"></textarea>
+      <div class="total"><span>Subtotal</span><b id="subtotal">R$ 0,00</b></div>
+      <button class="btn btn-wa" id="send">Enviar pedido pelo WhatsApp</button>
+      <button class="link" id="clear">Limpar pedido</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
